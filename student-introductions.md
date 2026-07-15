@@ -25,3 +25,10 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 - **Date Added:** 
 
 
+### Methsara Dahan
+- **GitHub Username:** @TharunethMDMD
+- **Location:** Colombo
+- **Background:** Student
+- **Learning Goals:** Master Git workflows and collaborative development
+- **Fun Fact:** howmuch i eat i can't gain weight
+- **Date Added:** July 15, 2026
